@@ -1,0 +1,15 @@
+{
+  "name": "Nexa Mart – stock count",
+  "short_name": "Nexa Stock",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f6f9",
+  "theme_color": "#1c3d6e",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
